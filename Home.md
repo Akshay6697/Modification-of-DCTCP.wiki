@@ -8,16 +8,16 @@ T-DCTCP is modification of DC-TCP. The paper gives 3 modifications that we plan 
 
 [3] Dynamic calculation of Delayed Ack Timeout
 #### Weekly Progress
-##### Week 1: Understanding the RFC 8257 - Data Center TCP (DCTCP): TCP Congestion Control for Data Centers
-[1] Read the RFC
 
-[2] Understood Explicit Congestion Notification, that forms the basis of DC-TCP
+##### Week 1: Understood Explicit Congestion Notification, that forms the basis of DC-TCP
 
-##### Week 2: Understood the implementation of ECN and DCTCP in ns-3
+##### Week 2: Understanding the RFC 8257 - Data Center TCP (DCTCP): TCP Congestion Control for Data Centers
 
-##### Week 3: Read the paper - TCP improvements for data center networks
+##### Week 3: Understood the implementation of ECN and DCTCP in ns-3
 
-##### Week 4: Implemented modification 1
+##### Week 4: Read the paper - TCP improvements for data center networks
+
+##### Week 5: Implemented modification 1
  
 
 
