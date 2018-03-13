@@ -11,13 +11,12 @@ T-DCTCP is modification of DC-TCP. The paper gives 3 modifications that we plan 
 
 ##### Week 1: Understood Explicit Congestion Notification, that forms the basis of DC-TCP
 
-##### Week 2: Understanding the RFC 8257-Data Center TCP (DCTCP): TCP Congestion Control for Data Centers
+##### Week 2: Understanding the RFC 8257 - Data Center TCP (DCTCP): TCP Congestion Control for Data Centers
 
-##### Week 3: Understood the implementation of ECN and DCTCP in ns-3
+##### Week 3: Understood the implementation of DCTCP in ns-3
 
 ##### Week 4: Read the paper - TCP improvements for data center networks
 
 ##### Week 5: Implemented modification 1
- 
-
-
+1.  Added the attribute 'ProtocolType' - decides which protocol to use 
+2.  Implemented the new congestion avoidance method
