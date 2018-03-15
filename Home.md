@@ -29,7 +29,7 @@ T-DCTCP is modification of DC-TCP. The paper gives 3 modifications that we plan 
 ##### Week 4: Read the paper - TCP improvements for data center networks
 [1]  Understood the performance limitations of DCTCP and the proposed modifications
 
-[2]  Summary of the same can be found [here](https://github.com/Akshay6697/Modification-of-DCTCP/wiki/Summary-of-T-DCTCP)
+[2]  Summary of the same can be found [here](https://github.com/Akshay6697/Modification-of-DCTCP/wiki/Summary-of-TDCTCP)
 
 ##### Week 5: Implemented modification 1: Increasing cwnd on ECE = 0
 [1]  Added the attribute 'ProtocolType' - decides which protocol to use 
