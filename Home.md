@@ -12,8 +12,6 @@ T-DCTCP is modification of DC-TCP. The paper gives 3 modifications that we plan 
 ##### Week 1: Understood Explicit Congestion Notification, that forms the basis of DC-TCP
 [1] Read the ECN rfc 3168 and cleared the doubts 
 
-[2] 
-
 ##### Week 2: Read the RFC 8257 - Data Center TCP (DCTCP): TCP Congestion Control for Data Centers
 [1]  Understood the requirements of Data Center 
 
@@ -33,10 +31,4 @@ T-DCTCP is modification of DC-TCP. The paper gives 3 modifications that we plan 
 
 ##### Week 5: Implemented modification 1: Increasing cwnd on ECE = 0
 [1]  Added the attribute 'ProtocolType' - decides which protocol to use 
-
-[2]  
-
-##### Week 6: 
-[1]
-
-[2]
+  
