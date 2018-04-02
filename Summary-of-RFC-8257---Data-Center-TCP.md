@@ -14,3 +14,41 @@ The performance of TCP is not satisfactory in DCNs due to some issues. Those iss
 - The switches (or other intermediate devices in the network) detect congestion and set the CE codepoint in the IP header.
 - The receiver echoes the congestion info back to the sender, using the ECE flag in the TCP header.
 - The sender computes a congestion estimate and reacts by reducing the TCP congestion window (cwnd) accordingly.
+
+##### _Working_
+- Sender must be able to determine the number of bytes sent that encountered congestion.  Thus, the normal ECN is not 
+ sufficient.
+- Brute force solution is to send an ACK for every packet. But this prevents use of delayed ACK .
+- DC TCP introduced a boolean TCP state variable called DCTCP congestion encountered aka DCTCP.CE, used on receiver side.
+- On sender side, few more variables are introduced as follows:
+   - DCTCP.WindowEnd - 
+   - DCTCP.BytesAcked - no. of bytes that were acknowledged during that window
+   - DCTCP.BytesMarked - no. of bytes that encountered congestion during that window
+   - DCTCP.Alpha - Congestion Estimate
+
+_Algorithm for calculating DCTCP.Alpha and cwnd_
+  
+```
+
+      1. DCTCP.BytesMarked = DCTCP.BytesAcked = 0
+
+      2. while ( ACK no <= DCTCP.WindowEnd )
+                {
+			a.  BytesAcked = SEG.ACK - SND.UNA
+
+			b.  DCTCP.BytesAcked += BytesAcked
+
+                        c.   if( ECE flag is set)
+                                DCTCP.BytesMarked += BytesAcked
+		}
+
+     3. M = DCTCP.BytesMarked / DCTCP.BytesAcked        //  Congestion level for current observation window
+
+     4. DCTCP.Alpha = DCTCP.Alpha * (1 - g) + g * M     // g is between 0 and 1, called as estimation gain
+
+     5. cwnd = cwnd * (1 - DCTCP.Alpha / 2)
+ 
+     6. DCTCP.WindowEnd = SND.NXT                      // Set the next observation window
+
+```
+
