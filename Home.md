@@ -17,7 +17,7 @@ T-DCTCP is modification of DC-TCP. The paper gives 3 modifications that we plan 
 
 [2]  Analyzed how the requirements of Data Center are met by the proposed rfc
 
-[3]  Summary of the same can be found [here](https://github.com/Akshay6697/Modification-of-DCTCP/wiki/Summary-of-RFC-8257--Data-Center-TCP)
+[3]  Summary of the same can be found [here](https://github.com/Akshay6697/Modification-of-DCTCP/wiki/Summary-of-RFC-8257---Data-Center-TCP)
 
 ##### Week 3: Understood the implementation of DCTCP in ns-3
 [1]  Downloaded the DCTCP patch and noticed the implementation
