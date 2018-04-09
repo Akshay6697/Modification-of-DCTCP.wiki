@@ -31,7 +31,7 @@ file. We wrote an alternate code for the same in tcp-dctcp.cc (/src/internet/mod
 
 ### Week 7:
 * Discussed approaches for modification 2 with Mohit sir
-* Decided the most feasible and implemented it
+* Chose the most feasible approach and implemented it
 
 ### Week 8:
 * Read about writing test cases
