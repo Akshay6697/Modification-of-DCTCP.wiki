@@ -27,7 +27,7 @@ Welcome to the Modification-of-DCTCP wiki!
 ### Week 6:
 *  Found an error in our modification 1 code
 *  After discussing with Viyom sir, we implemented it by overriding IncreaseWindow() function from tcp-congestion-ops.cc 
-file. We wrote an alternate code for the same in tcp-dctcp.cc (/src/internet/model/tcp-congestion-ops.cc)
+file. We wrote an alternate code for the same in tcp-dctcp.cc (/src/internet/model/tcp-dctcp.cc)
 
 ### Week 7:
 * Discussed approaches for modification 2 with Mohit sir
