@@ -37,6 +37,10 @@ file. We wrote an alternate code for the same in tcp-dctcp.cc (/src/internet/mod
 * Read about writing test cases
 * Writing test cases for protocol setting, Modification 1 and Modification 2
 
+### Week 9:
+* Testing for modification-1 and Modification-2 is done
+* Thinking about approaches for modification-3
+
 ### List of files modified
 * `/src/internet/model/tcp-socket-base.cc`
 * `/src/internet/model/tcp-congestion-ops.cc`
